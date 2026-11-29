@@ -7,6 +7,7 @@ import p1xel.nobuildplus.storage.Locale;
 import java.util.ArrayList;
 import java.util.List;
 
+@Deprecated
 public enum ItemsAdderFlags implements Flag {
 
     // Reference: WorldGuard Compatibility with ItemsAdder

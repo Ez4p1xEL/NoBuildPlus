@@ -17,11 +17,11 @@ import java.util.Map;
 public class FlagRegistrationLoader {
 
     private static final Map<String, Flag[]> FLAG_REGISTRATION_HOOKS = new HashMap<String, Flag[]>() {{
-        put("ItemsAdder", ItemsAdderFlags.values());
+        //put("ItemsAdder", ItemsAdderFlags.values());
     }};
 
     private static final Map<String, List<Listener>> LISTENER_REGISTRATION = new HashMap<String, List<Listener>>() {{
-        put("ItemsAdder", Collections.singletonList(new ItemsAdderListener()));
+        //put("ItemsAdder", Collections.singletonList(new ItemsAdderListener()));
     }};
 
     public static void load(JavaPlugin plugin) {

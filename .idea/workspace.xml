@@ -5,7 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="ee5cfa3f-28a4-4b4c-84e2-0fe38aa08e89" name="Changes" comment="1.7.30 - add flag &quot;cushion&quot; to prevent interaction with cushion">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/p1xel/nobuildplus/flag/ItemsAdderFlags.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/p1xel/nobuildplus/flag/ItemsAdderFlags.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/p1xel/nobuildplus/hook/loader/FlagRegistrationLoader.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/p1xel/nobuildplus/hook/loader/FlagRegistrationLoader.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/p1xel/nobuildplus/listener/hookedplugins/ItemsAdderListener.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/p1xel/nobuildplus/listener/hookedplugins/ItemsAdderListener.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -60,12 +62,12 @@
     }
   ]
 }</component>
-  <component name="GithubPullRequestsUISettings">{
-  &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;https://github.com/Ez4p1xEL/NoBuildPlus.git&quot;,
-    &quot;accountId&quot;: &quot;9a8500f6-5977-4cb2-bd9d-ffefc57a97ad&quot;
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/Ez4p1xEL/NoBuildPlus.git",
+    "accountId": "d9976c99-5a79-422d-ab8c-f0c5005ab5c0"
   }
-}</component>
+}]]></component>
   <component name="MavenImportPreferences">
     <option name="generalSettings">
       <MavenGeneralSettings>
@@ -82,61 +84,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="0.0026136219148904876" />
-      <entry key="MS500" value="0.40366632364180566" />
-      <entry key="S2" value="2.545460801326846" />
-      <entry key="S5" value="6.5822365765573325" />
-      <entry key="S10" value="11.371467351593495" />
-      <entry key="S30" value="19.833217577181745" />
-      <entry key="S60" value="25.761741205465857" />
-      <entry key="M2" value="32.975044476761354" />
-      <entry key="M5" value="47.35412628910981" />
-      <entry key="M10" value="63.72378916615212" />
-      <entry key="M15" value="76.68263004211957" />
-      <entry key="M30" value="111.88889221177433" />
-      <entry key="H1" value="180.39828408415516" />
-      <entry key="H2" value="302.9434735764842" />
-      <entry key="H4" value="454.20529488177823" />
-      <entry key="D1" value="703.4252569838387" />
-      <entry key="W1" value="765.8425715869533" />
+      <entry key="MS100" value="1.0187922547782007E-294" />
+      <entry key="MS500" value="1.5908056578597386E-59" />
+      <entry key="S2" value="1.997135959197366E-15" />
+      <entry key="S5" value="1.395808692063372E-6" />
+      <entry key="S10" value="0.0024769872142751" />
+      <entry key="S30" value="1.0088569106011334" />
+      <entry key="S60" value="5.572900502203087" />
+      <entry key="M2" value="16.371160329178338" />
+      <entry key="M5" value="40.92867015056314" />
+      <entry key="M10" value="65.5792137857757" />
+      <entry key="M15" value="82.65543237355486" />
+      <entry key="M30" value="122.85985884851979" />
+      <entry key="H1" value="194.18978736666628" />
+      <entry key="H2" value="318.6321860216282" />
+      <entry key="H4" value="472.2610055044373" />
+      <entry key="D1" value="726.6377869176321" />
+      <entry key="W1" value="790.5646355886995" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="1.0" />
       <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0" />
-      <entry key="S30" value="1.0000063269702348" />
-      <entry key="S60" value="1.0068698670329814" />
-      <entry key="M2" value="1.3029359620227505" />
-      <entry key="M5" value="5.035890198801252" />
-      <entry key="M10" value="13.027556978467086" />
-      <entry key="M15" value="20.81560207601989" />
-      <entry key="M30" value="42.10525416720086" />
-      <entry key="H1" value="74.79139336500667" />
-      <entry key="H2" value="119.25798369198367" />
-      <entry key="H4" value="166.83747057853037" />
-      <entry key="D1" value="239.32500791699118" />
-      <entry key="W1" value="256.879825449559" />
+      <entry key="S2" value="1.000000000000003" />
+      <entry key="S5" value="1.0000015785156557" />
+      <entry key="S10" value="1.0012563903365466" />
+      <entry key="S30" value="1.1086459174644512" />
+      <entry key="S60" value="1.355896039740942" />
+      <entry key="M2" value="1.7881046624113255" />
+      <entry key="M5" value="4.249763642368645" />
+      <entry key="M10" value="10.980213334256753" />
+      <entry key="M15" value="18.29845611908679" />
+      <entry key="M30" value="39.30285305670621" />
+      <entry key="H1" value="72.41303861634232" />
+      <entry key="H2" value="117.72047928530472" />
+      <entry key="H4" value="166.3463546872852" />
+      <entry key="D1" value="240.72604001886378" />
+      <entry key="W1" value="258.7878918134765" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.020193728461809838" />
-      <entry key="MS500" value="0.5727349320438906" />
-      <entry key="S2" value="2.952917305463098" />
-      <entry key="S5" value="7.255588480876934" />
-      <entry key="S10" value="12.184933772831538" />
-      <entry key="S30" value="20.74977118413329" />
-      <entry key="S60" value="26.71630925945856" />
-      <entry key="M2" value="34.24384205482675" />
-      <entry key="M5" value="52.3545419869572" />
-      <entry key="M10" value="76.70926328679019" />
-      <entry key="M15" value="97.45283156181003" />
-      <entry key="M30" value="153.94481263529502" />
-      <entry key="H1" value="255.14313034234286" />
-      <entry key="H2" value="422.1633799971317" />
-      <entry key="H4" value="621.0158542263017" />
-      <entry key="D1" value="942.7437636419986" />
-      <entry key="W1" value="1022.7213978820163" />
+      <entry key="MS100" value="0.02701678847837078" />
+      <entry key="MS500" value="0.4856537477708167" />
+      <entry key="S2" value="0.8347985501567082" />
+      <entry key="S5" value="0.9303234893361372" />
+      <entry key="S10" value="0.9681959520246126" />
+      <entry key="S30" value="2.1032179215761313" />
+      <entry key="S60" value="6.917608308155698" />
+      <entry key="M2" value="18.14710486274338" />
+      <entry key="M5" value="45.15788979649199" />
+      <entry key="M10" value="76.52828191589067" />
+      <entry key="M15" value="100.91694950842015" />
+      <entry key="M30" value="162.118325352596" />
+      <entry key="H1" value="266.5586687376658" />
+      <entry key="H2" value="436.3155514512377" />
+      <entry key="H4" value="638.5807681501822" />
+      <entry key="D1" value="967.3573282343687" />
+      <entry key="W1" value="1049.351526647523" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -150,40 +152,41 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Downloaded.Files.Path.Enabled&quot;: &quot;false&quot;,
-    &quot;Maven.NoBuildPlus [clean].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.NoBuildPlus [install,--non-recursive].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.NoBuildPlus [package].executor&quot;: &quot;Run&quot;,
-    &quot;Repository.Attach.Annotations&quot;: &quot;false&quot;,
-    &quot;Repository.Attach.JavaDocs&quot;: &quot;false&quot;,
-    &quot;Repository.Attach.Sources&quot;: &quot;false&quot;,
-    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;D:/Space/Projects/NoBuildPlus&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
-    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;org.jetbrains.plugins.github.ui.GithubSettingsConfigurable&quot;,
-    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Downloaded.Files.Path.Enabled": "false",
+    "Maven.NoBuildPlus [clean].executor": "Run",
+    "Maven.NoBuildPlus [install,--non-recursive].executor": "Run",
+    "Maven.NoBuildPlus [package].executor": "Run",
+    "Maven.NoBuildPlus [process-test-classes].executor": "Run",
+    "Repository.Attach.Annotations": "false",
+    "Repository.Attach.JavaDocs": "false",
+    "Repository.Attach.Sources": "false",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "D:/Space/Projects/NoBuildPlus",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="D:\Space\Projects\NoBuildPlus\src\main\resources\templates" />

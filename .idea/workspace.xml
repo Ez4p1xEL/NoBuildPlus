@@ -4,10 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="ee5cfa3f-28a4-4b4c-84e2-0fe38aa08e89" name="Changes" comment="1.7.30 - add flag &quot;cushion&quot; to prevent interaction with cushion">
-      <change beforePath="$PROJECT_DIR$/src/main/java/p1xel/nobuildplus/flag/ItemsAdderFlags.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/p1xel/nobuildplus/flag/ItemsAdderFlags.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/p1xel/nobuildplus/hook/loader/FlagRegistrationLoader.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/p1xel/nobuildplus/hook/loader/FlagRegistrationLoader.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/p1xel/nobuildplus/listener/hookedplugins/ItemsAdderListener.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/p1xel/nobuildplus/listener/hookedplugins/ItemsAdderListener.java" afterDir="false" />
+    <list default="true" id="ee5cfa3f-28a4-4b4c-84e2-0fe38aa08e89" name="Changes" comment="1.7.40 - Removed ItemsAdder flags">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/p1xel/nobuildplus/listener/version/FeatureListenerLoader.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/p1xel/nobuildplus/listener/version/FeatureListenerLoader.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/p1xel/nobuildplus/listener/version/feature/CushionListener.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/p1xel/nobuildplus/listener/version/feature/CushionListener.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -68,13 +68,6 @@
     "accountId": "d9976c99-5a79-422d-ab8c-f0c5005ab5c0"
   }
 }]]></component>
-  <component name="MavenImportPreferences">
-    <option name="generalSettings">
-      <MavenGeneralSettings>
-        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
-      </MavenGeneralSettings>
-    </option>
-  </component>
   <component name="MavenRunner">
     <option name="delegateBuildToMaven" value="true" />
   </component>
@@ -84,61 +77,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0187922547782007E-294" />
-      <entry key="MS500" value="1.5908056578597386E-59" />
-      <entry key="S2" value="1.997135959197366E-15" />
-      <entry key="S5" value="1.395808692063372E-6" />
-      <entry key="S10" value="0.0024769872142751" />
-      <entry key="S30" value="1.0088569106011334" />
-      <entry key="S60" value="5.572900502203087" />
-      <entry key="M2" value="16.371160329178338" />
-      <entry key="M5" value="40.92867015056314" />
-      <entry key="M10" value="65.5792137857757" />
-      <entry key="M15" value="82.65543237355486" />
-      <entry key="M30" value="122.85985884851979" />
-      <entry key="H1" value="194.18978736666628" />
-      <entry key="H2" value="318.6321860216282" />
-      <entry key="H4" value="472.2610055044373" />
-      <entry key="D1" value="726.6377869176321" />
-      <entry key="W1" value="790.5646355886995" />
+      <entry key="MS100" value="1.3724162361713658E-125" />
+      <entry key="MS500" value="3.5191372575011743E-25" />
+      <entry key="S2" value="3.32072011361157E-6" />
+      <entry key="S5" value="0.026876285159427256" />
+      <entry key="S10" value="0.5923692496627879" />
+      <entry key="S30" value="5.00808719901119" />
+      <entry key="S60" value="8.764490492987301" />
+      <entry key="M2" value="12.0379730215353" />
+      <entry key="M5" value="21.03203462402108" />
+      <entry key="M10" value="42.931394864041806" />
+      <entry key="M15" value="63.69740336356097" />
+      <entry key="M30" value="113.48157866352979" />
+      <entry key="H1" value="192.97977285421115" />
+      <entry key="H2" value="323.8922666117227" />
+      <entry key="H4" value="485.5989165834862" />
+      <entry key="D1" value="757.5275541461208" />
+      <entry key="W1" value="826.6135409065031" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="1.0" />
       <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.000000000000003" />
-      <entry key="S5" value="1.0000015785156557" />
-      <entry key="S10" value="1.0012563903365466" />
-      <entry key="S30" value="1.1086459174644512" />
-      <entry key="S60" value="1.355896039740942" />
-      <entry key="M2" value="1.7881046624113255" />
-      <entry key="M5" value="4.249763642368645" />
-      <entry key="M10" value="10.980213334256753" />
-      <entry key="M15" value="18.29845611908679" />
-      <entry key="M30" value="39.30285305670621" />
-      <entry key="H1" value="72.41303861634232" />
-      <entry key="H2" value="117.72047928530472" />
-      <entry key="H4" value="166.3463546872852" />
-      <entry key="D1" value="240.72604001886378" />
-      <entry key="W1" value="258.7878918134765" />
+      <entry key="S2" value="1.0000019929866804" />
+      <entry key="S5" value="1.007927425198799" />
+      <entry key="S10" value="1.1258535114611454" />
+      <entry key="S30" value="1.7954150254800139" />
+      <entry key="S60" value="2.261273331602788" />
+      <entry key="M2" value="2.5930090080158763" />
+      <entry key="M5" value="3.220780349674154" />
+      <entry key="M10" value="6.265689925671316" />
+      <entry key="M15" value="11.241890629953852" />
+      <entry key="M30" value="29.443489743204157" />
+      <entry key="H1" value="62.415882966629624" />
+      <entry key="H2" value="109.63987431864676" />
+      <entry key="H4" value="161.32597723817884" />
+      <entry key="D1" value="241.75188550486249" />
+      <entry key="W1" value="261.48364594325625" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.02701678847837078" />
-      <entry key="MS500" value="0.4856537477708167" />
-      <entry key="S2" value="0.8347985501567082" />
-      <entry key="S5" value="0.9303234893361372" />
-      <entry key="S10" value="0.9681959520246126" />
-      <entry key="S30" value="2.1032179215761313" />
-      <entry key="S60" value="6.917608308155698" />
-      <entry key="M2" value="18.14710486274338" />
-      <entry key="M5" value="45.15788979649199" />
-      <entry key="M10" value="76.52828191589067" />
-      <entry key="M15" value="100.91694950842015" />
-      <entry key="M30" value="162.118325352596" />
-      <entry key="H1" value="266.5586687376658" />
-      <entry key="H2" value="436.3155514512377" />
-      <entry key="H4" value="638.5807681501822" />
-      <entry key="D1" value="967.3573282343687" />
-      <entry key="W1" value="1049.351526647523" />
+      <entry key="MS100" value="6.679038703984003E-5" />
+      <entry key="MS500" value="0.14619845800649342" />
+      <entry key="S2" value="0.6183565580064967" />
+      <entry key="S5" value="0.8581809448497784" />
+      <entry key="S10" value="1.6091026381733704" />
+      <entry key="S30" value="6.7261500722529055" />
+      <entry key="S60" value="10.970658397817703" />
+      <entry key="M2" value="14.596920121431433" />
+      <entry key="M5" value="24.234991767232057" />
+      <entry key="M10" value="49.17894871177419" />
+      <entry key="M15" value="74.91657352164407" />
+      <entry key="M30" value="142.89205202846045" />
+      <entry key="H1" value="255.35781369051392" />
+      <entry key="H2" value="433.49770573619145" />
+      <entry key="H4" value="646.899174044955" />
+      <entry key="D1" value="999.2729255719705" />
+      <entry key="W1" value="1088.0961774524221" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -155,6 +148,7 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "Downloaded.Files.Path.Enabled": "false",
+    "Maven.NoBuildPlus [clean,process-test-classes].executor": "Run",
     "Maven.NoBuildPlus [clean].executor": "Run",
     "Maven.NoBuildPlus [install,--non-recursive].executor": "Run",
     "Maven.NoBuildPlus [package].executor": "Run",
@@ -179,10 +173,10 @@
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
-    "project.structure.last.edited": "Project",
+    "project.structure.last.edited": "Artifacts",
     "project.structure.proportion": "0.15",
     "project.structure.side.proportion": "0.2",
-    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable",
+    "settings.editor.selected.configurable": "MavenSettings",
     "to.speed.mode.migration.done": "true",
     "vue.rearranger.settings.migration": "true"
   }
@@ -200,6 +194,11 @@
       <recent name="p1xel.nobuildplus.listener.gui" />
       <recent name="p1xel.nobuildplus.flag" />
     </key>
+  </component>
+  <component name="RunAnythingCache">
+    <option name="myCommands">
+      <command value="mvn package" />
+    </option>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
@@ -688,7 +687,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="1.5.4 update - world flag menu remake" />
     <MESSAGE value="1.5.41" />
     <MESSAGE value="1.5.50 update - flag registry" />
     <MESSAGE value="update README.md" />
@@ -713,7 +711,8 @@
     <MESSAGE value="1.7.20" />
     <MESSAGE value="updated DominionAPI" />
     <MESSAGE value="1.7.30 - add flag &quot;cushion&quot; to prevent interaction with cushion" />
-    <option name="LAST_COMMIT_MESSAGE" value="1.7.30 - add flag &quot;cushion&quot; to prevent interaction with cushion" />
+    <MESSAGE value="1.7.40 - Removed ItemsAdder flags" />
+    <option name="LAST_COMMIT_MESSAGE" value="1.7.40 - Removed ItemsAdder flags" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />

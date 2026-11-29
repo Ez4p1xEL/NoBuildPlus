@@ -15,12 +15,7 @@ import p1xel.nobuildplus.listener.version.FeatureListener;
 import p1xel.nobuildplus.world.ProtectedWorld;
 import p1xel.nobuildplus.world.WorldManager;
 
-import java.util.ArrayList;
-import java.util.Arrays;
-import java.util.List;
-
 public class CushionListener implements FeatureListener {
-    private List<Material> cushionMaterials = new ArrayList<>();
 
     @Override
     public String getName() {
@@ -29,27 +24,7 @@ public class CushionListener implements FeatureListener {
 
     @Override
     public boolean matchRequirement(int[] version) {
-        boolean matched = version[0] >= 26 && version[1] >= 3;
-        if (matched) {
-            cushionMaterials = Arrays.asList(
-                    Material.WHITE_CUSHION,
-                    Material.ORANGE_CUSHION,
-                    Material.MAGENTA_CUSHION,
-                    Material.LIGHT_BLUE_CUSHION,
-                    Material.YELLOW_CUSHION,
-                    Material.LIME_CUSHION,
-                    Material.PINK_CUSHION,
-                    Material.GRAY_CUSHION,
-                    Material.LIGHT_GRAY_CUSHION,
-                    Material.CYAN_CUSHION,
-                    Material.PURPLE_CUSHION,
-                    Material.BLUE_CUSHION,
-                    Material.BROWN_CUSHION,
-                    Material.GREEN_CUSHION,
-                    Material.RED_CUSHION,
-                    Material.BLACK_CUSHION);
-        }
-        return matched;
+        return version[0] >= 26 && version[1] >= 3;
     }
 
     @Flag("cushion")

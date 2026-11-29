@@ -45,7 +45,7 @@ public class FeatureListenerLoader {
             try {
                 plugin.getServer().getPluginManager().registerEvent((Class<? extends Event>) Class.forName("io.papermc.paper.event.entity.EntityBreakByEntityEvent"), new PaperCushionBreakListener(), EventPriority.NORMAL, new PaperEventExecutor(), plugin);
             } catch (ClassNotFoundException e) {
-                throw new RuntimeException(e);
+                plugin.getLogger().warning("This message should not be appeared for Paper 26.3+");
             }
         }
 

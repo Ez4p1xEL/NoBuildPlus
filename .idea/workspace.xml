@@ -5,25 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="ee5cfa3f-28a4-4b4c-84e2-0fe38aa08e89" name="Changes" comment="1.7.30 - add flag &quot;cushion&quot; to prevent interaction with cushion">
-      <change afterPath="$PROJECT_DIR$/src/main/java/p1xel/nobuildplus/listener/version/PaperEventExecutor.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/p1xel/nobuildplus/listener/version/feature/CushionListener.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/p1xel/nobuildplus/listener/version/feature/PaperCushionBreakListener.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/p1xel/nobuildplus/Flags.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/p1xel/nobuildplus/Flags.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/p1xel/nobuildplus/listener/version/FeatureListenerLoader.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/p1xel/nobuildplus/listener/version/FeatureListenerLoader.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/config.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/config.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/flags.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/flags.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/lang/de.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/lang/de.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/lang/en.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/lang/en.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/lang/ja.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/lang/ja.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/lang/ru.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/lang/ru.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/lang/zh_CN.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/lang/zh_CN.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/lang/zh_TW.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/lang/zh_TW.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/arena.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/templates/arena.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/default.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/templates/default.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/instance.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/templates/instance.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/lobby.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/templates/lobby.yml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -100,61 +82,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0001263811651337" />
-      <entry key="MS500" value="1.1952513404070164" />
-      <entry key="S2" value="2.9735336405225783" />
-      <entry key="S5" value="6.840230712464113" />
-      <entry key="S10" value="11.245577032233784" />
-      <entry key="S30" value="18.89227249074268" />
-      <entry key="S60" value="24.445975943117798" />
-      <entry key="M2" value="31.41269212969008" />
-      <entry key="M5" value="45.60618904226462" />
-      <entry key="M10" value="61.893828384843005" />
-      <entry key="M15" value="74.81924360732229" />
-      <entry key="M30" value="109.9888115539155" />
-      <entry key="H1" value="178.47901368943104" />
-      <entry key="H2" value="301.01136044914955" />
-      <entry key="H4" value="452.25622398646726" />
-      <entry key="D1" value="701.4384093591185" />
-      <entry key="W1" value="763.8446173740756" />
+      <entry key="MS100" value="0.0026136219148904876" />
+      <entry key="MS500" value="0.40366632364180566" />
+      <entry key="S2" value="2.545460801326846" />
+      <entry key="S5" value="6.5822365765573325" />
+      <entry key="S10" value="11.371467351593495" />
+      <entry key="S30" value="19.833217577181745" />
+      <entry key="S60" value="25.761741205465857" />
+      <entry key="M2" value="32.975044476761354" />
+      <entry key="M5" value="47.35412628910981" />
+      <entry key="M10" value="63.72378916615212" />
+      <entry key="M15" value="76.68263004211957" />
+      <entry key="M30" value="111.88889221177433" />
+      <entry key="H1" value="180.39828408415516" />
+      <entry key="H2" value="302.9434735764842" />
+      <entry key="H4" value="454.20529488177823" />
+      <entry key="D1" value="703.4252569838387" />
+      <entry key="W1" value="765.8425715869533" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="2.5084513652205753E-86" />
-      <entry key="S5" value="1.0880793315527583E-34" />
-      <entry key="S10" value="1.821100289348699E-17" />
-      <entry key="S30" value="6.6773769043665136E-6" />
-      <entry key="S60" value="0.0070575405316127245" />
-      <entry key="M2" value="0.3070459384839818" />
-      <entry key="M5" value="4.057703897898979" />
-      <entry key="M10" value="12.060017220696786" />
-      <entry key="M15" value="19.851238587991023" />
-      <entry key="M30" value="41.14219954665661" />
-      <entry key="H1" value="73.82454774843742" />
-      <entry key="H2" value="118.2845472928038" />
-      <entry key="H4" value="165.85609508437287" />
-      <entry key="D1" value="238.32946858742648" />
-      <entry key="W1" value="255.88050962116074" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.0000063269702348" />
+      <entry key="S60" value="1.0068698670329814" />
+      <entry key="M2" value="1.3029359620227505" />
+      <entry key="M5" value="5.035890198801252" />
+      <entry key="M10" value="13.027556978467086" />
+      <entry key="M15" value="20.81560207601989" />
+      <entry key="M30" value="42.10525416720086" />
+      <entry key="H1" value="74.79139336500667" />
+      <entry key="H2" value="119.25798369198367" />
+      <entry key="H4" value="166.83747057853037" />
+      <entry key="D1" value="239.32500791699118" />
+      <entry key="W1" value="256.879825449559" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.0012612152994082738" />
-      <entry key="MS500" value="0.45207046502075865" />
-      <entry key="S2" value="2.6830713666212116" />
-      <entry key="S5" value="6.709745296897329" />
-      <entry key="S10" value="11.174150044275938" />
-      <entry key="S30" value="18.850931511605904" />
-      <entry key="S60" value="24.422361053653127" />
-      <entry key="M2" value="31.696590316676094" />
-      <entry key="M5" value="49.63279027674438" />
-      <entry key="M10" value="73.91392798117198" />
-      <entry key="M15" value="94.62651853403445" />
-      <entry key="M30" value="151.08239195712162" />
-      <entry key="H1" value="252.2573728055916" />
-      <entry key="H2" value="419.2580115909506" />
-      <entry key="H4" value="618.085499646091" />
-      <entry key="D1" value="939.7613923705719" />
-      <entry key="W1" value="1019.7241300958426" />
+      <entry key="MS100" value="0.020193728461809838" />
+      <entry key="MS500" value="0.5727349320438906" />
+      <entry key="S2" value="2.952917305463098" />
+      <entry key="S5" value="7.255588480876934" />
+      <entry key="S10" value="12.184933772831538" />
+      <entry key="S30" value="20.74977118413329" />
+      <entry key="S60" value="26.71630925945856" />
+      <entry key="M2" value="34.24384205482675" />
+      <entry key="M5" value="52.3545419869572" />
+      <entry key="M10" value="76.70926328679019" />
+      <entry key="M15" value="97.45283156181003" />
+      <entry key="M30" value="153.94481263529502" />
+      <entry key="H1" value="255.14313034234286" />
+      <entry key="H2" value="422.1633799971317" />
+      <entry key="H4" value="621.0158542263017" />
+      <entry key="D1" value="942.7437636419986" />
+      <entry key="W1" value="1022.7213978820163" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -188,7 +170,7 @@
     &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
     &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
     &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;D:/Space/Projects/NoBuildPlus/src/main/resources/templates&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/Space/Projects/NoBuildPlus&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
@@ -219,8 +201,7 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-30f59d01ecdd-63390994e64e-intellij.indexing.shared.core-IU-262.8665.337" />
-        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.8665.337" />
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.353" />
       </set>
     </attachedChunks>
   </component>

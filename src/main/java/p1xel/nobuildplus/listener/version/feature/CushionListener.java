@@ -1,24 +1,13 @@
 package p1xel.nobuildplus.listener.version.feature;
 
-import org.bukkit.Location;
 import org.bukkit.Material;
-import org.bukkit.block.Block;
 import org.bukkit.entity.Entity;
 import org.bukkit.entity.EntityType;
 import org.bukkit.entity.Player;
 import org.bukkit.event.EventHandler;
-import org.bukkit.event.block.Action;
-import org.bukkit.event.block.BlockBreakEvent;
-import org.bukkit.event.entity.EntityDamageByEntityEvent;
-import org.bukkit.event.entity.EntityDamageEvent;
-import org.bukkit.event.entity.EntityDeathEvent;
 import org.bukkit.event.entity.EntityPlaceEvent;
 import org.bukkit.event.hanging.HangingBreakByEntityEvent;
-import org.bukkit.event.hanging.HangingBreakEvent;
-import org.bukkit.event.player.PlayerInteractAtEntityEvent;
 import org.bukkit.event.player.PlayerInteractEntityEvent;
-import org.bukkit.event.player.PlayerInteractEvent;
-import org.bukkit.util.Vector;
 import p1xel.nobuildplus.Flags;
 import p1xel.nobuildplus.hook.HookedPlugins;
 import p1xel.nobuildplus.listener.Flag;
@@ -26,27 +15,12 @@ import p1xel.nobuildplus.listener.version.FeatureListener;
 import p1xel.nobuildplus.world.ProtectedWorld;
 import p1xel.nobuildplus.world.WorldManager;
 
+import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
 
 public class CushionListener implements FeatureListener {
-    private final List<Material> cushionMaterials = Arrays.asList(
-            Material.WHITE_CUSHION,
-            Material.ORANGE_CUSHION,
-            Material.MAGENTA_CUSHION,
-            Material.LIGHT_BLUE_CUSHION,
-            Material.YELLOW_CUSHION,
-            Material.LIME_CUSHION,
-            Material.PINK_CUSHION,
-            Material.GRAY_CUSHION,
-            Material.LIGHT_GRAY_CUSHION,
-            Material.CYAN_CUSHION,
-            Material.PURPLE_CUSHION,
-            Material.BLUE_CUSHION,
-            Material.BROWN_CUSHION,
-            Material.GREEN_CUSHION,
-            Material.RED_CUSHION,
-            Material.BLACK_CUSHION);
+    private List<Material> cushionMaterials = new ArrayList<>();
 
     @Override
     public String getName() {
@@ -55,7 +29,27 @@ public class CushionListener implements FeatureListener {
 
     @Override
     public boolean matchRequirement(int[] version) {
-        return version[0] >= 26 && version[1] >= 3;
+        boolean matched = version[0] >= 26 && version[1] >= 3;
+        if (matched) {
+            cushionMaterials = Arrays.asList(
+                    Material.WHITE_CUSHION,
+                    Material.ORANGE_CUSHION,
+                    Material.MAGENTA_CUSHION,
+                    Material.LIGHT_BLUE_CUSHION,
+                    Material.YELLOW_CUSHION,
+                    Material.LIME_CUSHION,
+                    Material.PINK_CUSHION,
+                    Material.GRAY_CUSHION,
+                    Material.LIGHT_GRAY_CUSHION,
+                    Material.CYAN_CUSHION,
+                    Material.PURPLE_CUSHION,
+                    Material.BLUE_CUSHION,
+                    Material.BROWN_CUSHION,
+                    Material.GREEN_CUSHION,
+                    Material.RED_CUSHION,
+                    Material.BLACK_CUSHION);
+        }
+        return matched;
     }
 
     @Flag("cushion")

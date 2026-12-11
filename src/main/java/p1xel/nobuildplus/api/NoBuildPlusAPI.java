@@ -9,6 +9,8 @@ import p1xel.nobuildplus.Flag;
 import p1xel.nobuildplus.Flags;
 import p1xel.nobuildplus.world.ProtectedWorld;
 
+import java.util.List;
+
 public interface NoBuildPlusAPI {
 
     /**
@@ -115,6 +117,47 @@ public interface NoBuildPlusAPI {
      * @return true if the world is protected by NoBuildPlus
      **/
     boolean isWorldEnabled(String world);
+
+    /**
+     * Enable protection for a loaded world with the default template.
+     *
+     * @param worldName name of the loaded world
+     * @return true if the world is protected after this call
+     */
+    boolean enableWorld(String worldName);
+
+    /**
+     * Enable protection for a loaded world and apply the given template.
+     *
+     * @param worldName    name of the loaded world
+     * @param templateName name of the template, for example {@code instance}
+     * @return true if the world is protected and the template is applied
+     */
+    boolean enableWorld(String worldName, String templateName);
+
+    /**
+     * Disable protection for a world.
+     *
+     * @param worldName name of the world
+     * @return true if the world was enabled and is now disabled
+     */
+    boolean disableWorld(String worldName);
+
+    /**
+     * Apply a template to an already enabled world.
+     *
+     * @param worldName    name of the world
+     * @param templateName name of the template
+     * @return true if the template was applied
+     */
+    boolean applyTemplate(String worldName, String templateName);
+
+    /**
+     * Get all available template names.
+     *
+     * @return template names
+     */
+    List<String> getTemplateNames();
 
     /**
      * This is used to check whether the flag is loaded or not.

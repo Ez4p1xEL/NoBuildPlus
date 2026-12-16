@@ -32,80 +32,48 @@ public class GUIListener implements FeatureListener {
             return;
         }
 
+        InventoryHolder holder = inventory.getHolder();
+        if (!(holder instanceof GUIMain || holder instanceof GUIWorld || holder instanceof GUIWorldList
+                || holder instanceof GUITemplate || holder instanceof GUITemplateList)) {
+            return;
+        }
+
+        // 先取消点击，避免后续处理异常时事件未被取消导致物品被拿走
+        event.setCancelled(true);
+
+        ItemStack item = inventory.getItem(event.getSlot());
+        if (item == null) {
+            return;
+        }
+
+        ItemMeta meta = item.getItemMeta();
+        if (meta == null) {
+            return;
+        }
+
+        PersistentDataContainer container = meta.getPersistentDataContainer();
+        if (!container.has(menu_id_key, PersistentDataType.STRING)) {
+            return;
+        }
+
+        String menuId = container.get(menu_id_key, PersistentDataType.STRING);
+        if (menuId == null) {
+            return;
+        }
+
         Player player = (Player) entity;
 
-        InventoryHolder holder = inventory.getHolder();
         if (holder instanceof GUIMain) {
-
-            ItemStack item = inventory.getItem(event.getSlot());
-            ItemMeta meta = item.getItemMeta();
-            if (meta != null) {
-                PersistentDataContainer container = meta.getPersistentDataContainer();
-                if (container.has(menu_id_key, PersistentDataType.STRING)) {
-                    GUIMain gui = (GUIMain) holder;
-                    gui.check(player, container.get(menu_id_key, PersistentDataType.STRING), event.getClick());
-                }
-            }
-            event.setCancelled(true);
-            return;
+            ((GUIMain) holder).check(player, menuId, event.getClick());
+        } else if (holder instanceof GUIWorld) {
+            ((GUIWorld) holder).check(player, menuId, event.getSlot());
+        } else if (holder instanceof GUIWorldList) {
+            ((GUIWorldList) holder).check(player, menuId, event.getClick());
+        } else if (holder instanceof GUITemplate) {
+            ((GUITemplate) holder).check(player, menuId, event.getSlot());
+        } else if (holder instanceof GUITemplateList) {
+            ((GUITemplateList) holder).check(player, menuId, event.getClick());
         }
-
-        if (holder instanceof GUIWorld) {
-
-            ItemStack item = inventory.getItem(event.getSlot());
-            ItemMeta meta = item.getItemMeta();
-            if (meta != null) {
-                PersistentDataContainer container = meta.getPersistentDataContainer();
-                if (container.has(menu_id_key, PersistentDataType.STRING)) {
-                    GUIWorld gui = (GUIWorld) holder;
-                    gui.check(player, container.get(menu_id_key, PersistentDataType.STRING), event.getSlot());
-                }
-            }
-            event.setCancelled(true);
-            return;
-        }
-
-        if (holder instanceof GUIWorldList) {
-
-            ItemStack item = inventory.getItem(event.getSlot());
-            PersistentDataContainer container = item.getItemMeta().getPersistentDataContainer();
-            if (container.has(menu_id_key, PersistentDataType.STRING)) {
-                GUIWorldList gui = (GUIWorldList) holder;
-                gui.check(player, container.get(menu_id_key, PersistentDataType.STRING), event.getClick());
-            }
-            event.setCancelled(true);
-            return;
-        }
-
-        if (holder instanceof GUITemplate) {
-
-            ItemStack item = inventory.getItem(event.getSlot());
-            ItemMeta meta = item.getItemMeta();
-            if (meta != null) {
-                PersistentDataContainer container = meta.getPersistentDataContainer();
-                if (container.has(menu_id_key, PersistentDataType.STRING)) {
-                    GUITemplate gui = (GUITemplate) holder;
-                    gui.check(player, container.get(menu_id_key, PersistentDataType.STRING), event.getSlot());
-                }
-            }
-            event.setCancelled(true);
-            return;
-
-        }
-
-        if (holder instanceof GUITemplateList) {
-
-            ItemStack item = inventory.getItem(event.getSlot());
-            PersistentDataContainer container = item.getItemMeta().getPersistentDataContainer();
-            if (container.has(menu_id_key, PersistentDataType.STRING)) {
-                GUITemplateList gui = (GUITemplateList) holder;
-                gui.check(player, container.get(menu_id_key, PersistentDataType.STRING), event.getClick());
-            }
-            event.setCancelled(true);
-            return;
-        }
-
-
     }
 
     @Override

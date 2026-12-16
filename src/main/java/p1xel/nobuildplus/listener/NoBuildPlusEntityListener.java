@@ -44,7 +44,7 @@ public class NoBuildPlusEntityListener implements Listener {
     public void setTNTMinecart() {
         try {
             TNT_MINECART = EntityType.valueOf("MINECART_TNT");
-        } catch (NoSuchFieldError e) {
+        } catch (IllegalArgumentException | NoSuchFieldError e) {
             TNT_MINECART = EntityType.TNT_MINECART;
         }
     }

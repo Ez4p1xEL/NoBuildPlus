@@ -55,7 +55,7 @@ public class NBPWorld implements ProtectedWorld {
 
     @Override
     public boolean getFlag(Flag flag) {
-        return flags.get(flag);
+        return flags.getOrDefault(flag, true);
     }
 
     void updateFlag(Flag flag, boolean bool) {

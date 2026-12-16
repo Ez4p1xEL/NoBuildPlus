@@ -10,6 +10,7 @@ import org.bukkit.event.Listener;
 import p1xel.nobuildplus.NoBuildPlus;
 import p1xel.nobuildplus.listener.hookedplugins.DominionListener;
 import p1xel.nobuildplus.storage.Config;
+import p1xel.nobuildplus.storage.Logger;
 
 import java.util.Collections;
 import java.util.List;
@@ -35,32 +36,40 @@ public class HDom extends Hooks {
 
     @Override
     public boolean cancel(Location loc) {
-
-        DominionDTO d = dominionAPI.getDominion(loc);
-        return d != null && enabled;
+        return getDominion(loc) != null;
     }
 
     @Override
     public boolean cancel(Player p) {
-
-        Location loc = p.getLocation();
-        DominionDTO d = dominionAPI.getDominion(loc);
-        return d != null && enabled;
+        return getDominion(p.getLocation()) != null;
     }
 
     @Override
     public boolean cancel(Block b) {
-        Location loc = b.getLocation();
-        DominionDTO d = dominionAPI.getDominion(loc);
-        return d != null && enabled;
+        return getDominion(b.getLocation()) != null;
     }
 
     @Override
     public boolean cancel(Entity e) {
+        return getDominion(e.getLocation()) != null;
+    }
 
-        Location loc = e.getLocation();
-        DominionDTO d = dominionAPI.getDominion(loc);
-        return d != null && enabled;
+    /**
+     * 查询指定位置所属的 Dominion 领地，异常或功能未启用时返回 null。
+     *
+     * @param loc 要查询的位置
+     * @return 所在领地，不存在或查询失败时返回 null
+     */
+    private DominionDTO getDominion(Location loc) {
+        if (!enabled || dominionAPI == null) {
+            return null;
+        }
+        try {
+            return dominionAPI.getDominion(loc);
+        } catch (Exception e) {
+            Logger.debug("Dominion query failed at " + loc + ": " + e.getMessage());
+            return null;
+        }
     }
 
 
